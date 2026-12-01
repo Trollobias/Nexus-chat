@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Chat",
+  "description": "Local-first unified desktop messenger consolidating WhatsApp, Email, and Instagram into contact cards with folders, archive, on-device topic threads, and channel-aware reply routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
